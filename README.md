@@ -3,12 +3,12 @@
 ### Clash Verge Rev
 
 - Clash Verge Rev下载地址：[https://github.com/clash-verge-rev/clash-verge-rev/releases](https://github.com/clash-verge-rev/clash-verge-rev/releases)
-- Clash Verge Rev使用教程：[https://github.com/clashpanel/clash/wiki/clash_verge_rev](https://github.com/clashpanel/clash/wiki/clash_verge_rev)
+- Clash Verge Rev使用教程：[https://github.com/clashpanel/clash/wiki/clash-verge-rev](https://github.com/clashpanel/clash/wiki/clash-verge-rev)
 
 ### Clash Meta For Android
 
 - Clash Meta For Android下载地址：[https://github.com/MetaCubeX/ClashMetaForAndroid/releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
-- Clash Meta For Android使用教程：[https://github.com/clashpanel/clash/wiki/clash_meta_for_android](https://github.com/clashpanel/clash/wiki/clash_meta_for_android)
+- Clash Meta For Android使用教程：[https://github.com/clashpanel/clash/wiki/clash-meta-for-android](https://github.com/clashpanel/clash/wiki/clash-meta-for-android)
 
 ### FlClash
 
@@ -19,13 +19,13 @@
 ### Clash for Windows（停更）
 
 - Clash for Windows下载地址：[https://github.com/clashpanel/clash-for-windows](https://github.com/clashpanel/clash-for-windows)
-- Clash for Windows使用教程：[https://github.com/clashpanel/clash/wiki/clash_for_windows](https://github.com/clashpanel/clash/wiki/clash_for_windows)
+- Clash for Windows使用教程：[https://github.com/clashpanel/clash/wiki/clash-for-windows](https://github.com/clashpanel/clash/wiki/clash-for-windows)
 
 
 ### Clash for Android（停更）
 
 - Clash for Android下载地址：[https://github.com/clashpanel/clash-for-android)](https://github.com/clashpanel/clash-for-android)
-- Clash for Android使用教程：[https://github.com/clashpanel/clash/wiki/clash_for_android](https://github.com/clashpanel/clash/wiki/clash_for_android)
+- Clash for Android使用教程：[https://github.com/clashpanel/clash/wiki/clash-for-android](https://github.com/clashpanel/clash/wiki/clash-for-android)
 
 ### ClashX（停更）
 
